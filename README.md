@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # 💫 About Me:
 🔭 I'm currently working on: Python and shell scripting projects<br>👯 I'm looking to collaborate on: Open-source tools for underserved African communities, especially accessible fintech and agri-tech<br>🤝 I'm looking for help with: Code reviews, system design feedback, and DevOps best practices<br>🌱 I'm currently learning: Python, shell scripting, Next.js, Terraform and Kubernetes<br>💬 Ask me about: CoopConnect (farmer training scheduling), UmuziAI (SMS flood alerts for Kigali) and KukuKonnect (IoT for chicken coops)<br>⚡ Fun fact: I'm building toward financial services that work for everyone, not just the people the system was first designed around
 
